@@ -4,77 +4,58 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Michel Bouillon</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
       <h1>Michel Bouillon</h1>
       <img src="" alt="logo du restaurant" />
-      <img src="" alt="">
+      <img src="" alt="" />
     </header>
-      <section id ="haut">
-        <h2>L'ATELIER DES SAVEURS "BON APPETIT"</h2>
-        <p>Ici, les saveurs racontent une histoire</p>
-        <img src="" alt="fond de restaurant">
-        <p>CONTACTEZ-NOUS</p>
-      </section>
-
-      <form action="">
-        <label for="name">Nom :</label>
-        <input type="text" id="name" name="name" required />
-        <label for="number">Nombre :</label>
-        <input type="number" id="number" name="number" required />
-        <label for="start">Start date :</label>
-        <input
-          type="date"
-          id="start"
-          name="trip-start"
-          value="2025-11-13"
-          min="2026-01-01"
-          max="2026-12-31"
-          required
-        />
-
-        <input type="submit" value="Envoyer" />
-      </form>
+    <section id="haut">
+      <h2>L'ATELIER DES SAVEURS "BON APPETIT"</h2>
+      <p>Ici, les saveurs racontent une histoire</p>
+      <p>CONTACTEZ-NOUS</p>
     </section>
-<section id="Michel Bouillon">
+    <section id="Michel Bouillon">
+      <img src="img\chef_dark.jpg" alt="Photo du chef Michel" />
       <h2>Michel Bouillon</h2>
       <p>
-        Passionné de cuisine depuis mon enfance, passée à flâner dans les marchés de mon village,
-        j’ai gravi les échelons en travaillant dans plusieurs brigades prestigieuses à travers l’Europe.
-        Fort de ces expériences, j’ai finalement ouvert mon propre restaurant, où je propose une cuisine
-        sincère et créative, inspirée de mes voyages et de mes racines. Mon objectif : partager des émotions
-        à travers chaque assiette
+        Passionné de cuisine depuis mon enfance, passée à flâner dans les
+        marchés de mon village, j’ai gravi les échelons en travaillant dans
+        plusieurs brigades prestigieuses à travers l’Europe. Fort de ces
+        expériences, j’ai finalement ouvert mon propre restaurant, où je propose
+        une cuisine sincère et créative, inspirée de mes voyages et de mes
+        racines. Mon objectif : partager des émotions à travers chaque assiette
       </p>
-      <img src="" alt="Photo du chef Michel" /> <!-- en noir et blanc -->
-</section>
-<section id="creation du chef">
+    </section>
+    <section id="creation du chef">
       <h2>Création du chef</h2>
       <img src="" alt="Photo du plat" />
       <p>Nom du plat</p>
       <p>Description du plat</p>
       <p>Prix du plat</p>
-            <img src="" alt="Photo du plat" />
+      <img src="" alt="Photo du plat" />
       <p>Nom du plat</p>
       <p>Description du plat</p>
       <p>Prix du plat</p>
-            <img src="" alt="Photo du plat" />
+      <img src="" alt="Photo du plat" />
       <p>Nom du plat</p>
       <p>Description du plat</p>
       <p>Prix du plat</p>
-            <img src="" alt="Photo du plat" />
+      <img src="" alt="Photo du plat" />
       <p>Nom du plat</p>
       <p>Description du plat</p>
       <p>Prix du plat</p>
-            <img src="" alt="Photo du plat" />
+      <img src="" alt="Photo du plat" />
       <p>Nom du plat</p>
       <p>Description du plat</p>
       <p>Prix du plat</p>
-            <img src="" alt="Photo du plat" />
+      <img src="" alt="Photo du plat" />
       <p>Nom du plat</p>
       <p>Description du plat</p>
       <p>Prix du plat</p>
-</section>
+    </section>
     <section id="avis">
       <div class="avis">
         <h2>Avis</h2>
@@ -96,24 +77,39 @@
     <footer>
       <div class="Horaire">
         <h2>Horaires</h2>
-<p>Lundi</p>
-<p>12:00 - 14:00</p>
-<p>Mardi</p>
-<p>12:00 - 14:00/19:00 - 22:00</p>
-<p>Mercredi</p>
-<p>12:00 - 14:00/19:00 - 22:00</p>
-<p>Jeudi</p>
-<p>12:00 - 14:00/19:00 - 22:00</p>
-<p>Vendredi</p>
-<p>12:00 - 14:00/19:00 - 22:00</p>
-<p>Samedi</p>
-<p>12:00 - 14:00/19:00 - 22:00</p>
-<p>Dimanche</p>
-<p>Fermer</p>
+        <p>Lundi          12:00 - 14:00</p>
+        <p>Mardi 12:00 - 14:00/19:00 - 22:00</p>
+        <p>Mercredi 12:00 - 14:00/19:00 - 22:00</p>
+        <p>Jeudi 12:00 - 14:00/19:00 - 22:00</p>
+        <p>Vendredi 12:00 - 14:00/19:00 - 22:00</p>
+        <p>Samedi 12:00 - 14:00/19:00 - 22:00</p>
+        <p>Dimanche Fermer</p>
       </div>
       <h2>Nous contactez</h2>
       <p>80 Rue de la Vallée, 80000 Amiens</p>
       <p>Tel: +33(0)6 12 34 56 78</p>
+<form action="">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="name" required />
+        <br />
+
+        <label for="number">Nombre :</label>
+        <input type="number" id="number" name="number" required />
+        <br />
+
+        <label for="start">Start date :</label>
+        <input
+          type="date"
+          id="start"
+          name="trip-start"
+          value="2025-11-13"
+          min="2026-01-01"
+          max="2026-12-31"
+        />
+        <br />
+
+        <input type="submit" value="Envoyer" />
+      </form>
       <p>
         <a href="#">Facebook</a>
         <a href="#">Instagram</a>
