@@ -1,0 +1,35 @@
+@font-face {
+    font-family: Poppins;
+    src: url(./Poppins-Regular.ttf);
+}
+
+@font-face {
+    font-family: Kaushan;
+    src: url(./KaushanScript-Regular.ttf);
+
+}
+#avis h2 { 
+    font-family: Kaushan;
+    font-size: 1.6rem;
+}
+
+img {
+    width: 150px;
+}
+
+#plats p{
+    font-family: Poppins;
+    font-size: 1.6rem ;
+
+
+    
+}
+
+#plats img {
+    width: 400px;
+
+}
+
+
+
+
